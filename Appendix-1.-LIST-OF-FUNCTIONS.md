@@ -20,9 +20,9 @@
 
 **S/P** (**C/П**) - Starts / pauses the program
 
-**M→X** (**П→X**) [**0** to **F** or **L0** to **L3**] - Puts Memory or Loop Register content in Register X
+**M→X** (**П→X**, also **Пx** in some books) [**0** to **F** or **L0** to **L3**] - Puts Memory or Loop Register content in Register X
 
-**X→M** (**X→П**) [**0** to **F** or **L0** to **L3**] - Puts content of Register X into Memory or Loop Register
+**X→M** (**X→П**, also **П** in some books) [**0** to **F** or **L0** to **L3**] - Puts content of Register X into Memory or Loop Register
 
 **GOTO** (**БП**) [**0** to **9** or "B↑"] - Goes to line number
 
@@ -48,31 +48,142 @@
 
 **Cx** - Deletes the last number entry or clears X
 
-### F-Keys (yellow letters above the keys):
+### F-Keys (yellow labels above the keys):
 
-**X<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
+**F-X<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
 
-**X=0** (IFNOT X==0 GOTO <line number>) - Continues execution past the line if X is zero
+**F-X=0** (IFNOT X==0 GOTO <line number>) - Continues execution past the line if X is zero
 
-**X≥0** (IFNOT X>=0 GOTO <line number>) - Continues execution past the line if X is positive
+**F-X≥0** (IFNOT X>=0 GOTO <line number>) - Continues execution past the line if X is positive
 
-**X≠0** (IFNOT X!=0 GOTO <line number>) - Continues execution past the line if X non-zero
+**F-X≠0** (IFNOT X!=0 GOTO <line number>) - Continues execution past the line if X non-zero
 
-**L0** (WHILE L0>0 GOTO <line number>) - Loop by register L0
+**F-L0** (WHILE L0>0 GOTO <line number>) - Loop by register L0
 
-**L1** (WHILE L1>0 GOTO <line number>) - Loop by register L1
+**F-L1** (WHILE L1>0 GOTO <line number>) - Loop by register L1
 
-**L2** (WHILE L2>0 GOTO <line number>) - Loop by register L2
+**F-L2** (WHILE L2>0 GOTO <line number>) - Loop by register L2
 
-**L3** (WHILE L3>0 GOTO <line number>) - Loop by register L3
+**F-L3** (WHILE L3>0 GOTO <line number>) - Loop by register L3
 
-**sin** - Copies X to Bx, computes Sin(X), puts result in X
+**F-sin** - Copies X to Bx, computes Sin(X), puts result in X
+
+**F-sin⁻¹** - Copies X to Bx, computes Arcsin(X), puts result in X
+
+**F-e<sup>x</sup>** - Copies X to Bx, computes Exp(X), puts result in X
+
+**F-10<sup>x</sup>** - Copies X to Bx, computes 10<sup>x</sup>, puts result in X
+
+**F-cos** - Copies X to Bx, computes Cos(X), puts result in X
+
+**F-cos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
+
+**F-lg** - Copies X to Bx, computes Log<sub>10</sub>(X), puts result in X
+
+**F-◌** - Copies X to Bx, pops stack, copies Bx to T
+
+**F-tg** - Copies X to Bx, computes Tan(X), puts result in X
+
+**F-tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
+
+**F-ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
+
+**F-ABT** - Puts calculator in AUTO mode
+
+**F-√** - Copies X to Bx, computes square root of X, puts result in X
+
+**F-π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
+
+**F-x<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
+
+**F-ПРГ** - Puts calculator in PROG mode
+
+**F-1/x** - Copies X to Bx, computes 1/X, puts result in X
+
+**F-x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
+
+**F-Bx** - Pushes stack, Swaps Bx and X
+
+**F-CF** - Cancels F-button mode
+
+### K-Keys (blue labels above the keys):
+
+**K-X<0** (IFNOT X<Y GOTO <line number>) - Continues execution past the line if X is less than Y
+
+**K-X=0** (IFNOT X==Y GOTO <line number>) - Continues execution past the line if X is equal to Y
+
+**K-X≥0** (IFNOT X>=Y GOTO <line number>) - Continues execution past the line if X is more or equal to Y
+
+**K-X≠0** (IFNOT X!=Y GOTO <line number>) - Continues execution past the line if X is not equal to Y
+
+**K-M→X** (**KП→X**, also **KПx** in some books) [**0** to **F** or **L0** to **L3**] - Copies X into Bx, pushes stack, puts Extended Memory content to X by address stored in the register; registers 0-3 are auto-decremented, registers 4-6 are auto-incremented
+
+**K-X→M** (**KX→П**, also **KП** in some books) [**0** to **F** or **L0** to **L3**] - Copies X into extended Memory by the address in the register; registers 0-3 are auto-decremented, registers 4-6 are auto-incremented
+
+**K-БП** - Deliberately not implemented
+
+**K-ПП** - Deliberately not implemented
+
+**K-[X]** - Copies X to Bx, puts whole part of X into X
+
+**K-|X|** - Copies X to Bx, puts absolute value of X into X
 
 **sin⁻¹** - Copies X to Bx, computes Arcsin(X), puts result in X
 
 **e<sup>x</sup>** - Copies X to Bx, computes Exp(X), puts result in X
 
 **10<sup>x</sup>** - Copies X to Bx, computes 10<sup>x</sup>, puts result in X
+
+**K-{X}** - Copies X to Bx, puts fractional part of X into X
+
+**K-ЗH** (SIGN) - Copies X to Bx, puts into X: 1 if X>0, 0 if X==0, and -1 if X<0
+**cos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
+
+**K-lg** - Copies X to Bx, Log<sub>Y</sub>(X), puts result in X (note Y remains in stack!)
+
+**◌** - Copies X to Bx, pops stack, copies Bx to T
+
+**K-max** - Copies X to Bx, puts max(X,Y) into X, pops stack
+
+**tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
+
+**ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
+
+**ABT** - Puts calculator in AUTO mode
+
+**√** - Copies X to Bx, computes square root of X, puts result in X
+
+**π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
+
+**X<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
+
+**ПРГ** - Puts calculator in PROG mode
+
+**1/x** - Copies X to Bx, computes 1/X, puts result in X
+
+**x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
+
+**Bx** - Pushes stack, Swaps Bx and X
+
+**CF** - Cancels F-button mode
+
+### A-Keys (additional functions, for this resurrect only):
+
+**A-X<0** (LT> {text}) - sets/resets the T-register label
+
+**A-X=0** (LZ> {text}) - sets/resets the Z-register label
+
+**A-X≥0** (LY> {text}) - sets/resets the Y-register label
+
+**A-X≠0** (LX> {text}) - sets/resets the X-register label
+
+**А-M→X** [address] - Copies X into Bx, pushes stack, puts Extended Memory content to X by the address
+
+**А-X→M** [address] - Copies X into extended Memory by the address
+
+**A-e<sup>x</sup>** - Copies X to Bx, pushes stack, puts 2.748282... in X
+
+**A-HOП** - in PROG mode, deletes current line
 
 **cos** - Copies X to Bx, computes Cos(X), puts result in X
 
@@ -88,32 +199,27 @@
 
 **ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
 
-**◌** - Copies X to Bx, pops stack, copies Bx to T
+**ABT** - Puts calculator in AUTO mode
 
-**-** - Copies X to Bx, subtracts X from Y, pops stack, puts result in X
+**√** - Copies X to Bx, computes square root of X, puts result in X
 
-**+** - Copies X to Bx, adds X to Y, pops stack, puts result in X
+**π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
 
-**↔** - Copies X to Bx, swaps X and Y
+**X<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
 
-**EE** (**BП**) - Exponent entry
+**ПРГ** - Puts calculator in PROG mode
 
-**÷** - Copies X to Bx, subtracts X from Y, pops stack, puts result in X
+**1/x** - Copies X to Bx, computes 1/X, puts result in X
 
-**+** - Copies X to Bx, divides Y by X, pops stack, puts result in X
+**x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
 
-**×** - Copies X to Bx, multiplies X and Y, pops stack, puts result in X
-
-**B↑** - Completes any number entry or pushes the stack
+**Bx** - Pushes stack, Swaps Bx and X
 
 **CF** - Cancels F-button mode
-
-
 
 Empty               	Ignores an empty line
 Comment             	Ignores the program line
 Number              	Sends a number into stack X
-1/X                 	Computes inverse of X
 |X|                 	Computes modulus X
 AND                 	Computes logical AND between X and Y (as integers)
 DEG                 	Set trig mode to Degrees

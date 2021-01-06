@@ -1,4 +1,4 @@
-## This list describes differences between the "Classic MK-52" and this Resurrect
+## This list describes differences between the "Classic MK-52" and this "MK-52 Resurrect"
 
 ### Layer and Mode Keys:
 

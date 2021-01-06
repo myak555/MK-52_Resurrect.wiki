@@ -51,61 +51,61 @@
 ### F-Keys (yellow labels above the keys):
 
 
-**F-X<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
+**FX<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
 
-**F-X=0** (IFNOT X==0 GOTO <line number>) - Continues execution past the line if X is zero
+**FX=0** (IFNOT X==0 GOTO <line number>) - Continues execution past the line if X is zero
 
-**F-X≥0** (IFNOT X>=0 GOTO <line number>) - Continues execution past the line if X is positive
+**FX≥0** (IFNOT X>=0 GOTO <line number>) - Continues execution past the line if X is positive
 
-**F-X≠0** (IFNOT X!=0 GOTO <line number>) - Continues execution past the line if X non-zero
+**FX≠0** (IFNOT X!=0 GOTO <line number>) - Continues execution past the line if X non-zero
 
-**F-L0** (WHILE L0>0 GOTO <line number>) - Loop by register L0
+**FL0** (WHILE L0>0 GOTO <line number>) - Loop by register L0
 
-**F-L1** (WHILE L1>0 GOTO <line number>) - Loop by register L1
+**FL1** (WHILE L1>0 GOTO <line number>) - Loop by register L1
 
-**F-L2** (WHILE L2>0 GOTO <line number>) - Loop by register L2
+**FL2** (WHILE L2>0 GOTO <line number>) - Loop by register L2
 
-**F-L3** (WHILE L3>0 GOTO <line number>) - Loop by register L3
+**FL3** (WHILE L3>0 GOTO <line number>) - Loop by register L3
 
-**F-sin** - Copies X to Bx, computes Sin(X), puts result in X
+**Fsin** - Copies X to Bx, computes Sin(X), puts result in X
 
-**F-sin⁻¹** - Copies X to Bx, computes Arcsin(X), puts result in X
+**Fsin⁻¹** - Copies X to Bx, computes Arcsin(X), puts result in X
 
-**F-e<sup>x</sup>** - Copies X to Bx, computes Exp(X), puts result in X
+**Fe<sup>x</sup>** - Copies X to Bx, computes Exp(X), puts result in X
 
-**F-10<sup>x</sup>** - Copies X to Bx, computes 10<sup>x</sup>, puts result in X
+**F10<sup>x</sup>** - Copies X to Bx, computes 10<sup>x</sup>, puts result in X
 
-**F-cos** - Copies X to Bx, computes Cos(X), puts result in X
+**Fcos** - Copies X to Bx, computes Cos(X), puts result in X
 
-**F-cos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
+**Fcos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
 
-**F-lg** - Copies X to Bx, computes Log<sub>10</sub>(X), puts result in X
+**Flg** - Copies X to Bx, computes Log<sub>10</sub>(X), puts result in X
 
-**F-◌** - Copies X to Bx, pops stack, copies Bx to T
+**F◌** - Copies X to Bx, pops stack, copies Bx to T
 
-**F-tg** - Copies X to Bx, computes Tan(X), puts result in X
+**Ftg** - Copies X to Bx, computes Tan(X), puts result in X
 
-**F-tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
+**tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
 
-**F-ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
+**ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
 
-**F-ABT** - Puts calculator in AUTO mode
+**ABT** - Puts calculator in AUTO mode
 
-**F-√** - Copies X to Bx, computes square root of X, puts result in X
+**√** - Copies X to Bx, computes square root of X, puts result in X
 
-**F-π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
+**π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
 
-**F-x<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
+**x<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
 
-**F-ПРГ** - Puts calculator in PROG mode
+**ПРГ** - Puts calculator in PROG mode
 
-**F-1/x** - Copies X to Bx, computes 1/X, puts result in X
+**1/x** - Copies X to Bx, computes 1/X, puts result in X
 
-**F-x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
+**x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
 
-**F-Bx** - Pushes stack, Swaps Bx and X
+**Bx** - Pushes stack, Swaps Bx and X
 
-**F-CF** - Cancels F-button mode
+**CF** - Cancels F-button mode
 
 ### K-Keys (blue labels above the keys):
 
@@ -177,7 +177,7 @@
 
 **A-ПП** - in PROG mode, inserts an additional line
 
-**A-HOП** - in PROG mode, deletes current line
+**A-0** - in PROG mode, deletes current line
 
 **A-°′→** - Copies X to Bx, converts X in degrees into radians
 

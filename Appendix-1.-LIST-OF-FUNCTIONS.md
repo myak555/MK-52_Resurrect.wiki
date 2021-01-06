@@ -50,6 +50,7 @@
 
 ### F-Keys (yellow labels above the keys):
 
+
 **F-X<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
 
 **F-X=0** (IFNOT X==0 GOTO <line number>) - Continues execution past the line if X is zero
@@ -128,46 +129,37 @@
 
 **K-|X|** - Copies X to Bx, puts absolute value of X into X
 
-**sin⁻¹** - Copies X to Bx, computes Arcsin(X), puts result in X
+**K-e<sup>x</sup>** - Copies X to Bx, pushes stack, puts e=2.71828... into X
 
-**e<sup>x</sup>** - Copies X to Bx, computes Exp(X), puts result in X
-
-**10<sup>x</sup>** - Copies X to Bx, computes 10<sup>x</sup>, puts result in X
+**K-HOП** (#) - in PROG mode, toggles line comment
 
 **K-{X}** - Copies X to Bx, puts fractional part of X into X
 
 **K-ЗH** (SIGN) - Copies X to Bx, puts into X: 1 if X>0, 0 if X==0, and -1 if X<0
-**cos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
 
 **K-lg** - Copies X to Bx, Log<sub>Y</sub>(X), puts result in X (note Y remains in stack!)
 
-**◌** - Copies X to Bx, pops stack, copies Bx to T
+**K˄** - Copies X to Bx, converts X and Y to integers, computes Bitwise AND between X and Y, pops stack, puts result into X 
 
 **K-max** - Copies X to Bx, puts max(X,Y) into X, pops stack
 
-**tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
+**K-°′→** - Copies X to Bx, converts X in degrees(hours) and minutes representation into decimal degrees(hours)
 
-**ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
+**K-°′″→** - Copies X to Bx, converts X in degrees(hours), minutes and seconds representation into decimal degrees(hours)
 
-**ABT** - Puts calculator in AUTO mode
+**K˅** - Copies X to Bx, converts X and Y to integers, computes Bitwise OR between X and Y, pops stack, puts result into X 
 
-**√** - Copies X to Bx, computes square root of X, puts result in X
+**K-→°′** - Copies X to Bx, converts X expressed in decimal degrees(hours) into degrees(hours) and minutes representation 
 
-**π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
+**K-→°′″** - Copies X to Bx, converts X expressed in decimal degrees(hours) into degrees(hours), minutes and seconds representation
 
-**X<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
+**K¤** - Copies X to Bx, converts X and Y to integers, computes Bitwise XOR between X and Y, pops stack, puts result into X 
 
-**ПРГ** - Puts calculator in PROG mode
+**K-СЧ** (RAND) - Copies X to Bx, pushes stack, puts a pseudo-random number in the range from 0.0 to 1.0 into X
 
-**1/x** - Copies X to Bx, computes 1/X, puts result in X
+**K-¤** - Copies X to Bx, converts X into an integer, computes Bitwise NOT of X, puts result into X 
 
-**x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
-
-**Bx** - Pushes stack, Swaps Bx and X
-
-**CF** - Cancels F-button mode
-
-### A-Keys (additional functions, for this resurrect only):
+### A-Keys (additional functions, for this Resurrect only):
 
 **A-X<0** (LT> {text}) - sets/resets the T-register label
 
@@ -183,89 +175,26 @@
 
 **A-e<sup>x</sup>** - Copies X to Bx, pushes stack, puts 2.748282... in X
 
+**A-ПП** - in PROG mode, inserts an additional line
+
 **A-HOП** - in PROG mode, deletes current line
 
-**cos** - Copies X to Bx, computes Cos(X), puts result in X
+**A-°′→** - Copies X to Bx, converts X in degrees into radians
 
-**cos⁻¹** - Copies X to Bx, computes Arccos(X), puts result in X
+**A-°′″→** - Copies X to Bx, converts X in inches into mm
 
-**lg** - Copies X to Bx, computes Log<sup>10</sup>(X), puts result in X
+**A-→°′** - Copies X to Bx, converts X in radians into degrees
 
-**◌** - Copies X to Bx, pops stack, copies Bx to T
+**A-→°′″** - Copies X to Bx, converts X in mm into inches
 
-**tg** - Copies X to Bx, computes Tan(X), puts result in X
+**A-ПРГ** - Puts calculator in LIST mode
 
-**tg⁻¹** - Copies X to Bx, computes Arctan(X), puts result in X
+**A-СЧ** (SEED) - Copies X to Bx, converts X into an integer, puts result as a seed number, pops stack
 
-**ln** - Copies X to Bx, computes natural logarithm of X, puts result in X
+**A-Cx** - Puts calculator to sleep
 
-**ABT** - Puts calculator in AUTO mode
+DEG - Set trig mode to Degrees
 
-**√** - Copies X to Bx, computes square root of X, puts result in X
+GRAD Set trig mode to Grads               	
 
-**π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
-
-**X<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
-
-**ПРГ** - Puts calculator in PROG mode
-
-**1/x** - Copies X to Bx, computes 1/X, puts result in X
-
-**x<sup>2</sup>** - Copies X to Bx, computes X*X, puts result in X
-
-**Bx** - Pushes stack, Swaps Bx and X
-
-**CF** - Cancels F-button mode
-
-Empty               	Ignores an empty line
-Comment             	Ignores the program line
-Number              	Sends a number into stack X
-|X|                 	Computes modulus X
-AND                 	Computes logical AND between X and Y (as integers)
-DEG                 	Set trig mode to Degrees
-e                   	Puts E in stack
-Enter               	Enters value into the stack
-{X}                 	Computes fractional part
-<-DM                	Converts DD.MMmmm into DD.dddd
-<-DMS               	Converts DD.MMSSss into DD.dddd
-IN->                	Converts mm into inches
-<-RAD               	Converts radian into degrees
-GRAD                	Set trig mode to Grads
-IFNOT X<0 GOTO      	Jumps to program line with conditon
-IFNOT X<Y GOTO      	Jumps to program line with conditon
-IFNOT X==0 GOTO     	Jumps to program line with conditon
-IFNOT X==Y GOTO     	Jumps to program line with conditon
-IFNOT X>=0 GOTO     	Jumps to program line with conditon
-IFNOT X>=Y GOTO     	Jumps to program line with conditon
-IFNOT X!=0 GOTO     	Jumps to program line with conditon
-IFNOT X!=Y GOTO     	Jumps to program line with conditon
-[X]                 	Computes whole part
-KM->X               	Indirect value from memory via a register
-KX->M               	Puts value into memory by an address in register
-LT>                 	Puts value into T Label
-LX>                 	Puts value into X Label
-LY>                 	Puts value into Y Label
-LZ>                 	Puts value into Z Label
-LOG                 	Computes logarithm X base Y (leaves Y in stack)
-MAX                 	Leaves maximum between X and Y
-M->X                	Gets value from memory
-/-/                 	Negates value
-NOP                 	Does nothing
-NOT                 	Computes logical AND between X and Y (as integers)
-OR                  	Computes logical OR between X and Y (as integers)
-pi                  	Puts PI in stack
-Bx                  	Recovers the previous value
-RAD                 	Set trig mode to Radians
-RAND                	Computes pseudo-random value
-RETURN              	Returns from a subroutine
-SEED                	Sets seed for the pseudo-random generator
-SIGN                	Computes sign (-1 for negative, 1 for positive)
-SQRT                	Computes square root of X
-DM->                	Converts DD.dddd into DD.MMmmm
-DMS->               	Converts DD.dddd into DD.MMSS
-<-IN                	Converts inches into mm
-RAD->               	Converts degrees into radian
-X^2                 	Computes X squared
-XOR                 	Computes logical XOR between X and Y (as integers)
-X^Y                 	Computes X power Y (leaves Y in stack)
-X->M                	Puts value into memory
+RAD -Set trig mode to Radians

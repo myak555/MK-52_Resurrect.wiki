@@ -12,9 +12,9 @@
 
 ### Basic Keys:
 
-**←STEP** (**←ШГ**) - Previous program line
-
 **STEP→** (**ШГ→**) - Next program line
+
+**←STEP** (**←ШГ**) - Previous program line
 
 **B/O** - Returns to zero program line, resets program stack
 
@@ -36,7 +36,7 @@
 
 **+** - Copies X to Bx, adds X to Y, pops stack, puts result in X
 
-**↔** - Copies X to Bx, swaps X and Y
+**←→** - Copies X to Bx, swaps X and Y
 
 **EE** (**BП**) - Exponent entry
 
@@ -50,7 +50,7 @@
 
 ### F-Keys (yellow labels above the keys):
 
-**↑↓** (DEG) - Set trig mode to Degrees
+**↑↓** (DEG) - In PROG mode, sets trig mode to Degrees
 
 **X<0** (IFNOT X<0 GOTO <line number>) - Continues execution past the line if X is negative
 
@@ -110,7 +110,7 @@
 
 ### K-Keys (blue labels above the keys):
 
-**↑↓** (RAD) - Set trig mode to Radian
+**↑↓** (RAD) - In PROG mode, RAD command (trig mode to Radian)
 
 **KX<0** (IFNOT X<Y GOTO <line number>) - Continues execution past the line if X is less than Y
 

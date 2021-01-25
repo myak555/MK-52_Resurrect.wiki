@@ -96,7 +96,7 @@
 
 **π** - Copies X to Bx, pushes stack, puts 3.1415926... in X
 
-**x<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack!)
+**x<sup>y</sup>** - Copies X to Bx, computes X^Y, puts result in X (note Y remains in stack; this is to preserve the reverse compatibility with the B3-34, MK-61 and MK-52 programs)
 
 **ПРГ** - Puts calculator in PROG mode
 
@@ -140,7 +140,7 @@
 
 **ЗH** (SIGN) - Copies X to Bx, puts into X: 1 if X>0, 0 if X==0, and -1 if X<0
 
-**K-lg** (LOG) - Copies X to Bx, Log<sub>Y</sub>(X), puts result in X (note Y remains in stack!)
+**K-lg** (LOG) - Copies X to Bx, pops stack, computes Log<sub>Y</sub>(X), puts result in X
 
 **˄** (AND) - Copies X to Bx, converts X and Y to integers, computes Bitwise AND between X and Y, pops stack, puts result into X 
 

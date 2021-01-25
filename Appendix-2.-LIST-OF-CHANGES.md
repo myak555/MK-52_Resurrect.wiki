@@ -58,7 +58,7 @@
 
 **HOП** (#) - in PROG mode, toggles line comment
 
-**K-lg** (LOG) - Copies X to Bx, Log<sub>Y</sub>(X), puts result in X (note Y remains in stack!)
+**K-lg** (LOG) - Copies X to Bx, pops stack, computes Log<sub>Y</sub>(X), puts result in X
 
 ### A-Keys (additional functions, for this Resurrect only):
 

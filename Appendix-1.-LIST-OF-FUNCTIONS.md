@@ -1,4 +1,4 @@
-## MK-52 implemented functions 06-Jan-2020
+## MK-52 implemented functions 31-Jan-2020
 
 ### Layer and Mode Keys:
 

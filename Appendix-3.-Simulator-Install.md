@@ -19,8 +19,25 @@
 
 ### To install on Linux under Wine:
 
+* Make sure Wine is installed. The instructions are [here](https://vitux.com/how-to-install-wine-on-ubuntu/).
 * Download MK52_Simulator.tar and unpack to any convenient location.
 * Navigate to the folder.
-* Right-click on the hhhrr.
-* Enter admin credentials.
+* Right-click on the setup.exe and select "Open with Wine Windows Program Loader".
 * Follow the Wizard as below.
+* Right-click on ~/.local/share/applications/wine/MK-52.desktop and allow "Execute:" under Permissions tab
+* If desired, copy the MK-52.desktop file from the Wine location into the /usr/share/applications:
+> sudo cp ~/.local/share/applications/wine/MK-52.desktop /usr/share/applications
+
+### Installation wizard steps:
+
+![Step 1](https://github.com/myak555/MK-52_Resurrect/blob/main/Images/Install_1.png)
+
+![Step 2](https://github.com/myak555/MK-52_Resurrect/blob/main/Images/Install_2.png)
+
+![Step 3](https://github.com/myak555/MK-52_Resurrect/blob/main/Images/Install_3.png)
+
+![Step 4](https://github.com/myak555/MK-52_Resurrect/blob/main/Images/Install_4.png)
+
+At this point, Windows 7 and above will dim the screen ask to confirm installation.
+
+![Step 5](https://github.com/myak555/MK-52_Resurrect/blob/main/Images/Install_5.png)

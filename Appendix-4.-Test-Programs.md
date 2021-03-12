@@ -70,9 +70,9 @@ enter:
 
 `52. 13`
 
-would jump to the calculation of square and then stop at line 13, because code "50" was also a code for "GOTO". Resurrect do not support such tricks, but its memory is much larger, so none of these tricks are required.
+would jump to the calculation of square and then stop at line 13, because code "50" is also a code for "STOP". Resurrect do not support such tricks, but its memory is much larger, so none of these tricks are required.
 
-The test programs are taken primarily from Shelest A.E. "Programmable Calculators in Physics", Moscow, "Nauka", 1988, ISBN 5-02-013793-6.
+The test programs are taken primarily, with the required modifications, from Shelest A.E. "Programmable Calculators in Physics", Moscow, "Nauka", 1988, ISBN 5-02-013793-6.
 
 ### [0001_Iteration](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/0001_Iteration.MK52)
 
@@ -120,4 +120,23 @@ The calculator displays:
 
 171! = +Inf
 
+### [0004_Summation](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/0004_Summation.MK52)
+
+Demonstrates computation of sum ∑k¯², 1 ≤ k ≤ 30
+
+After loading program, press **[B/O]**, **[S/P]**.
+
+The calculator displays: Y=30, X=1.6121501176
+
+The original MK-52 gave 1.6121501 due to lower precision.
+
+### [0005_Summation](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/0005_Summation.MK52)
+
+Demonstrates computation of sum ∑<sub>i=1..7</sub>∑<sub>j=1..8</sub>∑<sub>k=1..9</sub>[i j<sup>2</sup> Sin(k)],
+
+After loading program, press **[B/O]**, **[S/P]**.
+
+The calculator displays: X=4475.9543221
+
+The original MK-52 gave 4475.9543 due to lower precision. Note that the original calculator took about 35 minutes to execute this program. ESP32 is about 175 times faster.
 

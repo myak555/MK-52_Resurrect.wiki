@@ -18,6 +18,8 @@
 
 **0** to **9** and **.** - The number is now takes a single command line
 
+**Cx** - Wakes the calculator from sleep; in number edit mode - erases the last digit entered instead of erasing the entire entry
+
 ### F-Keys (yellow labels above the keys):
 
 **↑↓** (DEG) - Set trig mode to Degrees (In MK-52, this mode was set by a thumb switch)

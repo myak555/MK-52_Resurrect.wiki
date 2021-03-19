@@ -36,7 +36,7 @@
 
 **+** - Copies X to Bx, adds X to Y, pops stack, puts result in X
 
-**←→** - Copies X to Bx, swaps X and Y
+**↔** - Copies X to Bx, swaps X and Y
 
 **EE** (**BП**) - Exponent entry
 

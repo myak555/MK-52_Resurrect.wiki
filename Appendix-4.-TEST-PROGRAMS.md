@@ -149,6 +149,3 @@ After loading program, press **[B/O]**, **[S/P]** to zero the counter. Enter ato
 Example: H<sub>2</sub>SO<sub>4</sub>.
 
 Result: 98.077 g/Mole.
-
-To compute the S<sub>n</sub>, σ should be multiplied by sqrt(1-1/N): 1.59861050777 * sqrt(1-1/10) = 1.51657508881, as in the example 0009.
-

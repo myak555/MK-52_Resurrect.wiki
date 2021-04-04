@@ -70,4 +70,16 @@ enter:
 
 `52. 13`
 
-would jump to the calculation of square and then stop at line 13, because code "50" is also a code for "STOP". Resurrect do not support such tricks, but its memory is much larger, so none of these tricks are required.
+would jump to the calculation of square and then stop at line 13, because code "50" is also a code for "STOP". Resurrect do not support such tricks, but its memory is much larger, so none of these tricks are required. Just rewrite as:
+
+`0012: GOTO 0050`
+
+`0013: STOP`
+
+`...`
+
+`0050: Fx²`
+
+`0051: GOTO 0013`
+
+`0052: # COMMENT`

@@ -1,6 +1,6 @@
 ### Download file lengths and MD5 checksums:
-* MK52_Resurrect.tar: 1672192b, BCE0BE533F8D15FD4C6543BC51EB9110
-* MK52_Resurrect.zip: 1236006b, B6BDBEAD4D2E1D1ABA6A54C3C5E24D3F
+* MK52_Resurrect.tar: 1,690,624 bytes, dbb9c110e40c5e5ad166ff2bd7fe99af
+* MK52_Resurrect.zip: 1,246,469 bytes, 8e932e311123dbe3887a6eb13bcf090b
 
 ### To install on Windows 7 or above:
 

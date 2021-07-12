@@ -15,14 +15,15 @@ Given the initial latitude, longitude, course azimuth and range, finds the final
 * Read the new geoid latitude and longitude values in Registers X and Y;
 * To repeat the computation, press **[B/O]**, **[C/П]**; note that the previous latitude and longitude values are already in X and Y, so only enter azimuth and range for the next computation.
 
-Examples:
-
-Find the end coordinates for the initial 45°10.3'N 150°02.5'E, course 90°, distance 100 nm:
-
-Gives 45°10.3'N 152°24.3'E (spherical)
-   
-Find the end coordinates for the initial 30°10.3'N -150°03.7'W, course 215°19.3', distance 2896.4 nm:
-
-Gives 9°13.0'S 179°03.8'W (spherical) and 9°13.0'S 178°53.0'W (geoid)
+> Examples:
+>
+> Find the end coordinates for the initial 45°10.3'N 150°02.5'E, course 90°, distance 100 nm:
+>
+>    - Gives 45°10.3'N 152°24.3'E (spherical)
+>
+> Find the end coordinates for the initial 30°10.3'N -150°03.7'W, course 215°19.3', distance 2896.4 nm:
+>
+>    - Gives 9°13.0'S 179°03.8'W (spherical) and 9°13.0'S 178°53.0'W (geoid)
+>
 
 

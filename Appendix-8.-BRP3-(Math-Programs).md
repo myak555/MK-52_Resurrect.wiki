@@ -1,5 +1,7 @@
 ## BRP-3 Expansion Module ROM
 
+[All programs and the original Russian manual](https://github.com/myak555/MK-52_Resurrect/tree/main/MK-52_Sample_Programs/BRP-3)
+
 ### [BRP3 Program 1](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/BRP-3/BRP3_01_Square_Equation.MK52) Quadratic Equation (code 1000035).
 Solves ax<sup>2</sup> + bx + c = 0 for Real or Complex roots.
 * Put **a** into R7, **b** into R8, **c** into R9;

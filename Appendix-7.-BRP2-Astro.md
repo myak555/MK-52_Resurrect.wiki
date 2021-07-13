@@ -5,7 +5,7 @@
 * Krossovsky Geoid with e=0.0818 is used;
 * Angles are entered as DD.MMmmm, where DD is degrees, MM - whole minutes, mmm - decimal places of minutes;
 * West longitudes and South latitudes are negative;
-* Distances in nautical miles;
+* Distances in nautical miles (1 n.m. = 1852 meters ≈ 6076 feet ≈ 1.151 statute mile);
 * Angle mode should be kept in "DEG".
 
 ### [BRP2 Program 2.2](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/BRP-2/BRP2_22_Loxodrome1.MK52) Loxodrome Coordinates (codes 2196028 and 2201698).

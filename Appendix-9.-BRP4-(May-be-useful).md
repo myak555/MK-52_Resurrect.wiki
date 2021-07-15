@@ -1,6 +1,8 @@
 ## BRP-4 Expansion Module ROM
 
-[Some programs](https://github.com/myak555/MK-52_Resurrect/tree/main/MK-52_Sample_Programs/BRP-4)
+Most programs in BRP-4 are deprecated
+
+[Some programs are here](https://github.com/myak555/MK-52_Resurrect/tree/main/MK-52_Sample_Programs/BRP-4)
 
 **BRP4 Program 1** Rational nutrition for working adults.
 

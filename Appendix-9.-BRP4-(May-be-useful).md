@@ -72,3 +72,34 @@ Weekday = N mod 7 (0-Sunday, 1-Monday, etc.)
 **BRP4 Program 18** General part-time employee income tax (in the USSR).
 
 **BRP4 Program 19**  Part-time income tax for the Great Patriotic War veterans (in the USSR).
+
+### [BRP4 Program 24](https://github.com/myak555/MK-52_Resurrect/blob/main/MK-52_Sample_Programs/BRP-4/BRP4_24_TEMPERATURE.MK52) Temperature converter.
+
+Converts temperature between Celsius, Kelvin, Fahrenheit, and Rankine. 
+
+This program has been modified from the original version. The formulas used:
+
+F = 1.8 * C + 32
+K = C + 273.15
+R = F + 459.67
+
+* Load the program;
+* To convert from C: enter temperature, press **[B/O]**, **[C/П]**;
+* To convert from F: enter temperature, press **[БП]**, **[3]**, **[0]**, **[B↑]**, **[C/П]**;
+* To convert from K: enter temperature, press **[БП]**, **[4]**, **[0]**, **[B↑]**, **[C/П]**;
+* To convert from R: enter temperature, press **[БП]**, **[5]**, **[0]**, **[B↑]**, **[C/П]**;
+* The program returns: Register X - Celsius, Register Y - Kelvin, Register Z - Fahrenheit, Register T - Rankine;
+* The data also stored: Register 4 - Celsius, Register 7 - Kelvin, Register 6 - Fahrenheit, Register 9 - Rankine;
+
+> Examples:
+>
+> Convert temperature of 20 C:
+>
+>* Load program, enter 20, **[B/O]**, **[C/П]**;
+>* Rankine = 527.67, Fahrenheit = 68, Kelvin = 293.15, Celsius = 20.
+>
+> Convert temperature of 112 F:
+>
+>* Load program, enter 112, **[БП]**, **[3]**, **[0]**, **[B↑]**, **[C/П]**;
+>* Rankine = 571.67, Fahrenheit = 112, Kelvin = 317.59(4), Celsius = 44.4(4).
+>

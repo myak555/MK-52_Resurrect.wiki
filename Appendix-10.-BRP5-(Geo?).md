@@ -17,6 +17,7 @@ t = 1/(0.33267x+1)
 * Read CDF in Register X;
 
 > Examples:
+>
 > Ф(0.9) ≈ 0.18406036374 (the actual from Libre Office is 0.1840601253)
 >
 > Ф(0) ≈ 0.50001031772 (the actual is 1/2)

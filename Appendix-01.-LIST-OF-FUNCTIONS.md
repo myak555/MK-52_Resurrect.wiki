@@ -1,4 +1,4 @@
-## MK-52 implemented functions 31-Jan-2020
+## MK-52 implemented functions 28-Dec-2020
 
 ### Layer and Mode Keys:
 
@@ -196,4 +196,30 @@
 
 **A-СЧ** (SEED) - Copies X to Bx, converts X into an integer, puts result as a seed number, pops stack
 
+**A-√** (RADIUS) - Copies X to Bx, puts √(X<sup>2</sup> + Y<sup>2</sup>) into X, pops stack
+
+**A-<sup>1</sup>/<sub>x</sub>** (CARH) - Copies X to Bx, puts √(X<sup>2</sup> - Y<sup>2</sup>) into X, pops stack
+
 **A-Cx** - Puts calculator to sleep
+
+### FK-Keys (Press F followed by K, , for this Resurrect only):
+
+**FKsin** - Copies X to Bx, computes Sinh(X), puts result in X
+
+**FKsin⁻¹** - Copies X to Bx, computes Arsinh(X), puts result in X
+
+**FKcos** - Copies X to Bx, computes Cosh(X), puts result in X
+
+**FKcos⁻¹** - Copies X to Bx, computes Arcosh(X), puts result in X
+
+**FKtg** - Copies X to Bx, computes Tanh(X), puts result in X
+
+**FKtg⁻¹** - Copies X to Bx, computes Artanh(X), puts result in X
+
+### FA-Keys (Press F followed by A, , for this Resurrect only):
+
+**FA1** - Copies X to Bx, computes polynomial Ax+B, puts result in X
+
+**FA2** - Copies X to Bx, computes polynomial Ax<sup>2</sup>+Bx+C, puts result in X
+
+**FA3** - Copies X to Bx, computes polynomial Ax<sup>3</sup>+Bx<sup>2</sup>+Cx+D, puts result in X

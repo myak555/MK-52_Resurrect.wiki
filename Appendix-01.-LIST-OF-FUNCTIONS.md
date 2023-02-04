@@ -1,4 +1,4 @@
-## MK-52 implemented functions 28-Dec-2020
+## MK-52 implemented functions 04-Feb-2023
 
 ### Layer and Mode Keys:
 
@@ -12,7 +12,7 @@
 
 **FA** - calls the sixth keyboard layer
 
-**↑↓** - In AUTO mode, changes between degrees, radians and grads. In PROG and FILE mode, selects the the fifth keyboard layer
+**↑↓** - In AUTO mode, changes between degrees, radians and grads. In PROG and FILE mode, selects the the letter keyboard layer
 
 ### Basic Keys:
 
@@ -168,7 +168,7 @@
 
 ### A-Keys (additional functions, for this Resurrect only):
 
-**↑↓** (GRAD) - Set trig mode to Grads
+**↑↓** (GRAD) - In PROG mode, GRD command (trig mode to Grads)
 
 **AX<0** (LT> {text}) - sets/resets the T-register label
 
@@ -182,11 +182,15 @@
 
 **АX→M** [address] - Copies X into extended Memory by the address
 
-**A-e<sup>x</sup>** - Copies X to Bx, pushes stack, puts 2.748282... in X
+**A-БП** (LBR)- insert reset labels command (in PROG mode only)
 
-**A-ПП** - in PROG mode, inserts an additional line
+**A-ПП** - in PROG mode, inserts an additional program line
 
-**A-0** - in PROG mode, deletes current line
+**A-7** - LED ON
+
+**A-4** - LED OFF
+
+**A-0** - in PROG mode, allows to enter comment text
 
 **A←°′** (<-RAD)- Copies X to Bx, converts X in degrees into radians
 
@@ -210,23 +214,23 @@
 
 ### FK-Keys (Press F followed by K, applicable for this Resurrect only):
 
-**FKsin** - Copies X to Bx, computes Sinh(X), puts result in X
+**FKsin** (SINH) - Copies X to Bx, computes Sinh(X), puts result in X
 
-**FKsin⁻¹** - Copies X to Bx, computes Arsinh(X), puts result in X
+**FKsin⁻¹** (ArSINH) - Copies X to Bx, computes Arsinh(X), puts result in X
 
-**FKcos** - Copies X to Bx, computes Cosh(X), puts result in X
+**FKcos** (COSH) - Copies X to Bx, computes Cosh(X), puts result in X
 
-**FKcos⁻¹** - Copies X to Bx, computes Arcosh(X), puts result in X
+**FKcos⁻¹** (ArCOSH)- Copies X to Bx, computes Arcosh(X), puts result in X
 
-**FKtg** - Copies X to Bx, computes Tanh(X), puts result in X
+**FKtg** (TGH) - Copies X to Bx, computes Tanh(X), puts result in X
 
-**FKtg⁻¹** - Copies X to Bx, computes Artanh(X), puts result in X
+**FKtg⁻¹** (ArTGH) - Copies X to Bx, computes Artanh(X), puts result in X
 
-**FK√** - Copies X to Bx, computes Euler PROB(X) by Zelen-Severo approximation, puts result in X
+**FK√** (PROB) - Copies X to Bx, computes Euler PROB(X) by Zelen-Severo approximation, puts result in X
 
-**FKx<sup>y</sup>** - Copies X to Bx, computes Y<sup>x</sup>, pops stack, puts result in X 
+**FKx<sup>y</sup>** (Y^X)  - Copies X to Bx, computes Y<sup>x</sup>, pops stack, puts result in X 
 
-**FK1/x** - Copies X to Bx, computes PROB⁻¹(X) by iteratively solving Zelen-Severo approximation, puts result in X 
+**FK1/x** (RPROB) - Copies X to Bx, computes PROB⁻¹(X) by iteratively solving Zelen-Severo approximation, puts result in X 
 
 ### FA-Keys (Press F followed by A, applicable for this Resurrect only):
 

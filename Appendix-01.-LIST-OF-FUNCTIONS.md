@@ -8,6 +8,10 @@
 
 **A** - calls the fourth keyboard layer
 
+**FK** - calls the fifth keyboard layer
+
+**FA** - calls the sixth keyboard layer
+
 **↑↓** - In AUTO mode, changes between degrees, radians and grads. In PROG and FILE mode, selects the the fifth keyboard layer
 
 ### Basic Keys:
@@ -188,21 +192,23 @@
 
 **A←°′″** (<-IN)- Copies X to Bx, converts X in inches into mm
 
+**A-√** (CATH) - Copies X to Bx, puts √|X<sup>2</sup> - Y<sup>2</sup>| into X, pops stack
+
 **A°′→** - (RAD->)Copies X to Bx, converts X in radians into degrees
 
 **A°′″→** - (IN->) Copies X to Bx, converts X in mm into inches
 
 **A-ПРГ** - Puts calculator in LIST mode
 
+**A÷** (MOD) - Copies X to Bx, converts X and Y to integers, computes the reminder of their division, pops stack, puts result into X
+
+**A×** (CARTE) - Assuming Y is an angle and X is the radius, computes Cartesian coordinates into X and Y
+
 **A-СЧ** (SEED) - Copies X to Bx, converts X into an integer, puts result as a seed number, pops stack
-
-**A-√** (RADIUS) - Copies X to Bx, puts √(X<sup>2</sup> + Y<sup>2</sup>) into X, pops stack
-
-**A-<sup>1</sup>/<sub>x</sub>** (CARH) - Copies X to Bx, puts √(X<sup>2</sup> - Y<sup>2</sup>) into X, pops stack
 
 **A-Cx** - Puts calculator to sleep
 
-### FK-Keys (Press F followed by K, , for this Resurrect only):
+### FK-Keys (Press F followed by K, applicable for this Resurrect only):
 
 **FKsin** - Copies X to Bx, computes Sinh(X), puts result in X
 
@@ -216,10 +222,24 @@
 
 **FKtg⁻¹** - Copies X to Bx, computes Artanh(X), puts result in X
 
-### FA-Keys (Press F followed by A, , for this Resurrect only):
+**FK√** - Copies X to Bx, computes Euler PROB(X) by Zelen-Severo approximation, puts result in X
 
-**FA1** - Copies X to Bx, computes polynomial Ax+B, puts result in X
+**FKx<sup>y</sup>** - Copies X to Bx, computes Y<sup>x</sup>, pops stack, puts result in X 
+
+**FK1/x** - Copies X to Bx, computes PROB⁻¹(X) by iteratively solving Zelen-Severo approximation, puts result in X 
+
+### FA-Keys (Press F followed by A, applicable for this Resurrect only):
+
+**FA4** - Copies X to Bx, computes polynomial Ax+B, puts result in X, coefficients are taken from the corresponding main registers
+
+**FA1** (POLY1) - Copies X to Bx, computes polynomial Ax+B, puts result in X, coefficients are taken from the corresponding main registers
+
+**FA0** (INTER) - Assuming T=x<sub>1</sub>, Z=y<sub>1</sub>, Y=x<sub>2</sub>, X=y<sub>2</sub> 
 
 **FA2** - Copies X to Bx, computes polynomial Ax<sup>2</sup>+Bx+C, puts result in X
 
 **FA3** - Copies X to Bx, computes polynomial Ax<sup>3</sup>+Bx<sup>2</sup>+Cx+D, puts result in X
+
+**FA√** - Copies X to Bx, computes Euler PROB(X,X<sub>mean</sub>,σ), puts result in X; X<sub>mean</sub> is taken from register B and σ - from A
+
+**FA-√** (RADIUS) - Copies X to Bx, puts √(X<sup>2</sup> + Y<sup>2</sup>) into X, pops stack
